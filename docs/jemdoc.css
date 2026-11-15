@@ -421,6 +421,12 @@ table.imgtable, table.imgtable td {
 }
 
 /* Thumbnail is a link to the full-resolution figure */
+/* A three-layer montage is nearly square. In the default box it would shrink to
+   a third of the width, so a card can ask for a taller figure box. */
+.pubcard-fig.tall {
+    height: 300px;
+}
+
 a.pubcard-fig {
     text-decoration: none;
     cursor: zoom-in;
